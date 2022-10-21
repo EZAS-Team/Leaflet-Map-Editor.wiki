@@ -57,6 +57,12 @@ This page will provide a quick tutorial on how to download and setup MAMP.
 
 ## Step 3: Host the EZAS Map Editor with MAMP
 
+#### MAMP desktop shortcut here
+
+#### MAMP search bar here
+
+- Verify MAMP is functioning on your device by double clicking the desktop shortcut, or by enter **MAMP** in your search bar.
+
 
 
 
