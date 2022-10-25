@@ -57,11 +57,45 @@ This page will provide a quick tutorial on how to download and setup MAMP.
 
 ## Step 3: Host the EZAS Map Editor with MAMP
 
-#### MAMP desktop shortcut here
+![MAMP desktop shortcut](https://github.com/EZAS-Team/Leaflet-Map-Editor/blob/Alex-Dev-Wiki/images/mamp-desktop-shortcut.PNG)
 
-#### MAMP search bar here
+![MAMP search bar](https://github.com/EZAS-Team/Leaflet-Map-Editor/blob/Alex-Dev-Wiki/images/mamp-search-bar.png)
 
-- Verify MAMP is functioning on your device by double clicking the desktop shortcut, or by enter **MAMP** in your search bar.
+
+- Verify MAMP is functioning on your device by double clicking the desktop shortcut, or by entering **MAMP** in your search bar.
+
+**NOTICE:** The latest version of MAMP requires users to link either their OneDrive or Dropbox accounts to enable the cloud function. This will generate a popup in your default web browser. This is not required to host the EZAS Map Editor, so feel free to close this popup as it appears.
+
+![OneDrive](https://github.com/EZAS-Team/Leaflet-Map-Editor/blob/Alex-Dev-Wiki/images/cloud-provider-login-onedrive.png)
+
+![Dropbox](https://github.com/EZAS-Team/Leaflet-Map-Editor/blob/Alex-Dev-Wiki/images/dropbox-popup.png)
+
+![MAMP preferences](https://github.com/EZAS-Team/Leaflet-Map-Editor/blob/Alex-Dev-Wiki/images/mamp-preferences.png)
+
+- After MAMP has started up, click **MAMP->Preferences**
+
+![MAMP doc root](https://github.com/EZAS-Team/Leaflet-Map-Editor/blob/Alex-Dev-Wiki/images/mamp-doc-root.png)
+
+- Inside of preferences, click the **Server** tab
+- Next to Document Root, click the **Select** button. By default, the repository for the EZAS Map Editor will be stored in **Documents->Github**.
+
+![Leaflet-map-editor-root-doc](https://github.com/EZAS-Team/Leaflet-Map-Editor/blob/Alex-Dev-Wiki/images/leaflet-map-editor-root-doc.png)
+
+- Click the **Leaflet-Map-Editor** folder, then click **Select Folder**
+
+![preferences-ok](https://github.com/EZAS-Team/Leaflet-Map-Editor/blob/Alex-Dev-Wiki/images/preferences-ok.png)
+
+- Inside of preferences, click **OK**
+
+![Localhost](https://github.com/EZAS-Team/Leaflet-Map-Editor/blob/Alex-Dev-Wiki/images/localhost.png)
+
+- Launch your preferred web browser, and enter **localhost** in the URL bar
+- Next, click the **Editor** button
+
+#### EZAS Map Editor here
+
+- Congratulations! You have now setup MAMP to host the EZAS Map Editor.
+
 
 
 
